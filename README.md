@@ -10,6 +10,7 @@ The detailed documentation is available [here](https://developers.survicate.com/
 
 * Using Survicate Mobile SDK requires an account at [survicate.com](https://survicate.com). You can create your account [here](https://panel.survicate.com/signup) for free, or become invited to your company account by one of your colleagues.
 * Additionally, please check [iOS](/mobile-sdk/ios/) and [Android](/mobile-sdk/android/) library requirements, as they're applicable too.
+* iOS requires Flutter 3.27 or higher and Swift Package Manager. CocoaPods is not supported.
 
 ## Installation
 To use this plugin, add `survicate_sdk` as a [dependency in your pubspec.yaml file](https://flutter.dev/docs/development/platform-integration/platform-channels).
@@ -47,7 +48,11 @@ allprojects {
    - Define `WorkspaceKey` *String* in `Survicate` *Dictionary*.
    Your `Info.plist` file should looks like this:
    ![Info.plist example](/ios-infoplist.png)
-2. Run `pod update` in your `ios` directory.
+2. Enable Swift Package Manager. Flutter 3.44 and later enable it by default. On earlier versions, run:
+
+```bash
+flutter config --enable-swift-package-manager
+```
 
 ### Initialization
 
