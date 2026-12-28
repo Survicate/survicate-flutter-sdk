@@ -1,10 +1,9 @@
-name: Verify SDK Version Consistency
+name: Verify Release Tag
 
 permissions:
   contents: read
 
 on:
-  pull_request:
   workflow_call:
     inputs:
       tag:
@@ -13,20 +12,13 @@ on:
         type: string
 
 jobs:
-  verify-sdk-version:
-    name: Check SDK Version Consistency
+  verify-release-tag:
+    name: Check Release Tag
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-
-      - name: Extract Survicate iOS SDK version from Package.swift
-        id: package-version
-        run: |
-          VERSION=$(grep "survicate-ios-sdk.git" ios/survicate_sdk/Package.swift | sed -n 's/.*exact: "\([^"]*\)".*/\1/p' | tr -d '[:space:]')
-          echo "version=$VERSION" >> $GITHUB_OUTPUT
-          echo "Package.swift Survicate iOS SDK version: $VERSION"
 
       - name: Compare tag version with pubspec.yaml
         if: inputs.tag != ''
