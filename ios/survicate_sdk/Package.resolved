@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Survicate/survicate-ios-sdk.git",
       "state" : {
-        "revision" : "d0c0c5d2ec7a5e73e6e0a4d7bb849cfcefaca2ca",
-        "version" : "10.0.1"
+        "revision" : "4decf2694645d9706acb27b7c2b9be49436e7980",
+        "version" : "10.1.0"
       }
     }
   ],

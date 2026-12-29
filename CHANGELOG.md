@@ -1,3 +1,14 @@
+## 10.1.0 (2026-12-29)
+#### New
+- Questions can now show answers in flipped order: half of respondents see the default order, the other half see it reversed. Works for single choice, multiple choice, CSAT, and matrix questions (separate settings for rows and columns). Pinned answers stay in place.
+#### Updated
+- Bumping up reference of Android to 10.1.0
+- Bumping up reference of iOS to 10.1.0
+- iOS integration now requires Swift Package Manager and Flutter 3.27 or higher. CocoaPods is no longer supported.
+#### Fixed
+- An issue on iOS where AI follow-up questions were not displayed in the Text question.
+- An issue on iOS where the bundled SwiftDraw could clash with your app's own SwiftDraw.
+
 ## 10.0.0 (2026-11-25)
 #### New
 - Date questions can now be optional and support logic.
