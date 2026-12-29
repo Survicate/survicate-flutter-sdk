@@ -1,4 +1,4 @@
-## 10.1.0 (2026-12-28)
+## 10.1.0 (2026-12-29)
 #### New
 - Questions can now show answers in flipped order: half of respondents see the default order, the other half see it reversed. Works for single choice, multiple choice, CSAT, and matrix questions (separate settings for rows and columns). Pinned answers stay in place.
 #### Updated
